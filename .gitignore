@@ -17,3 +17,5 @@
 !/.github/
 /.github/*
 !/.github/workflows/
+# Ignorar dependencias de Node en el tema
+/themes/jca/node_modules/

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@source "../../**/*.php";
+@source "../js/**/*.js";
+
+@theme {
+    /* Paleta extraída del logo JCA */
+    --color-jca-bg: #021224;
+    /* Fondo principal azul noche muy oscuro */
+    --color-jca-surface: #032145;
+    /* Tarjetas y secciones (tono del cuadrado) */
+    --color-jca-primary: #00a8e8;
+    /* Azul eléctrico para botones / highlights */
+    --color-jca-accent: #00d4ff;
+    /* Cian brillante para glows, íconos y bordes */
+    --color-jca-border: #0a3a66;
+    /* Bordes sutiles */
+    --color-jca-text: #f8fafc;
+    /* Texto principal blanco */
+    --color-jca-muted: #94a3b8;
+    /* Texto secundario gris azulado */
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: var(--color-jca-bg);
+        color: var(--color-jca-text);
+    }
+}
+
+@layer components {
+    .jca-nav-desktop a {
+        position: relative;
+        transition: color 0.2s ease;
+    }
+
+    .jca-nav-desktop a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -4px;
+        width: 0;
+        height: 2px;
+        background-color: var(--color-jca-accent);
+        transition: width 0.25s ease;
+    }
+
+    .jca-nav-desktop a:hover,
+    .jca-nav-desktop .current-menu-item>a {
+        color: var(--color-jca-accent);
+    }
+
+    .jca-nav-desktop a:hover::after,
+    .jca-nav-desktop .current-menu-item>a::after {
+        width: 100%;
+    }
+
+    .jca-nav-mobile a {
+        display: block;
+        border-radius: 0.375rem;
+        padding: 0.5rem 0.75rem;
+        transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .jca-nav-mobile a:hover,
+    .jca-nav-mobile .current-menu-item>a {
+        background-color: var(--color-jca-bg);
+        color: var(--color-jca-accent);
+    }
+}
+
+.jca-footer-nav a {
+    transition: color 0.2s ease;
+}
+
+.jca-footer-nav a:hover,
+.jca-footer-nav .current-menu-item>a {
+    color: var(--color-jca-accent);
+}
