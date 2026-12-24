@@ -1,0 +1,15 @@
+# Ignorar todo dentro de wp-content por defecto
+/*
+
+# Mantener el .gitignore
+!.gitignore
+
+# Permitir solo tu tema jca
+!/themes/
+/themes/*
+!/themes/jca/
+
+# Permitir plugins propios más adelante (ignora todos por ahora)
+!/plugins/
+/plugins/*
+# !/plugins/nombre-de-tu-plugin/
