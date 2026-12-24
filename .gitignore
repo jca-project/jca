@@ -13,3 +13,7 @@
 !/plugins/
 /plugins/*
 # !/plugins/nombre-de-tu-plugin/
+# Permitir workflows de GitHub Actions
+!/.github/
+/.github/*
+!/.github/workflows/
